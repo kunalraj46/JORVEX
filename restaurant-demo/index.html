@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EMBER & OAK | Fine Dining Experience</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="#home" class="logo">EMBER <span>& OAK</span></a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#story">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Reservations</a>
+    </nav>
+
+    <a href="#contact" class="nav-btn">RESERVE A TABLE</a>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">AN EXTRAORDINARY DINING EXPERIENCE</p>
+
+        <h1>Where Fire<br>Meets <span>Flavor.</span></h1>
+
+        <p class="hero-description">
+            Discover exceptional cuisine, handcrafted with passion
+            and served with timeless elegance.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#menu" class="gold-btn">EXPLORE MENU ↗</a>
+            <a href="#story" class="text-btn">DISCOVER OUR STORY</a>
+        </div>
+    </div>
+</section>
+
+<!-- STORY -->
+
+<section class="story" id="story">
+
+    <p class="eyebrow">OUR PHILOSOPHY</p>
+
+    <h2>Crafted with Passion.<br>
+        <span>Served with Soul.</span>
+    </h2>
+
+    <p>
+        At EMBER & OAK, every dish tells a story.
+        We bring together quality ingredients, bold flavors
+        and thoughtful craftsmanship to create unforgettable moments.
+    </p>
+
+</section>
+
+<!-- MENU -->
+
+<section class="menu-section" id="menu">
+
+    <p class="eyebrow">A TASTE OF EXCELLENCE</p>
+
+    <h2>Our Signature <span>Menu</span></h2>
+
+    <p class="menu-subtitle">
+        A curated selection of flavors made to be remembered.
+    </p>
+
+    <div class="menu-grid">
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800" alt="Signature gourmet dish">
+
+            <div class="menu-info">
+                <div class="dish-heading">
+                    <h3>Chef's Special</h3>
+                    <span>₹549</span>
+                </div>
+                <p>A signature creation crafted with seasonal ingredients.</p>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=800" alt="Fresh garden salad">
+
+            <div class="menu-info">
+                <div class="dish-heading">
+                    <h3>Garden Fresh</h3>
+                    <span>₹299</span>
+                </div>
+                <p>Fresh greens and vibrant flavors in every bite.</p>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800" alt="Woodfire pizza">
+
+            <div class="menu-info">
+                <div class="dish-heading">
+                    <h3>Woodfire Delight</h3>
+                    <span>₹399</span>
+                </div>
+                <p>Handcrafted pizza with rich toppings and bold flavor.</p>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800" alt="Grilled gourmet platter">
+
+            <div class="menu-info">
+                <div class="dish-heading">
+                    <h3>Grilled Platter</h3>
+                    <span>₹649</span>
+                </div>
+                <p>Perfectly grilled favorites with signature seasoning.</p>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800" alt="Special artisan pizza">
+
+            <div class="menu-info">
+                <div class="dish-heading">
+                    <h3>Artisan Pizza</h3>
+                    <span>₹449</span>
+                </div>
+                <p>Classic comfort with a contemporary touch.</p>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800" alt="Dessert">
+
+            <div class="menu-info">
+                <div class="dish-heading">
+                    <h3>Golden Dessert</h3>
+                    <span>₹249</span>
+                </div>
+                <p>A sweet finish to an unforgettable dining experience.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <p class="demo-note">
+        * Menu and prices are for demonstration purposes only.
+    </p>
+
+</section>
+
+<!-- RESERVATION -->
+
+<section class="reservation" id="contact">
+
+    <p class="eyebrow">YOUR TABLE AWAITS</p>
+
+    <h2>Make It a <span>Moment.</span></h2>
+
+    <p class="reservation-description">
+        Good food. Great company. Unforgettable memories.
+    </p>
+
+    <form id="reservationForm" class="reservation-form">
+
+        <input
+            type="text"
+            id="guestName"
+            placeholder="Your Name"
+            required
+        >
+
+        <input
+            type="tel"
+            id="guestPhone"
+            placeholder="Phone Number"
+            required
+        >
+
+        <input
+            type="date"
+            id="bookingDate"
+            required
+        >
+
+        <select id="guestCount" required>
+            <option value="">Number of Guests</option>
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+            <option>5 Guests</option>
+            <option>6+ Guests</option>
+        </select>
+
+        <button type="submit" class="gold-btn">
+            REQUEST A RESERVATION ↗
+        </button>
+
+    </form>
+
+    <p class="demo-note">
+        Reservation requests are subject to confirmation.
+    </p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>EMBER <span>& OAK</span></h2>
+
+    <p>Where Fire Meets Flavor.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#story">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Reservations</a>
+    </div>
+
+    <small>
+        © 2026 EMBER & OAK. Concept website designed by
+        JORVEX Technologies.
+    </small>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
